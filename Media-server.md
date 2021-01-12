@@ -3,6 +3,8 @@ SRS:
 
 -https://segmentfault.com/a/1190000022872065
 -https://www.cnblogs.com/yjmyzz/p/srs_study_1_install_push_and_pull_stream.html
+-start command:
+https://blog.csdn.net/samuelandkevin/article/details/88368254?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-2&spm=1001.2101.3001.4242
 
 
 
