@@ -1,9 +1,13 @@
 
 SRS:
-`**HIGHLIGHTS:**`
-`**1. _st_idle_thread_start( call _ST_VP_IDLE ) is a coroutine used to check the epoll IO even.**`
-`**2.All the place using thread means it need to be put in a queue for the re-schedule.**`
-`**3.SWITCH is not a specific way only for thread, some functions like sychroninizaion or SLEEP,ST_POLL,ST_COND_SIGNAL need to SWITCH as well.**`
+
+HIGHLIGHTS:
+```
+1. _st_idle_thread_start( call _ST_VP_IDLE ) is a coroutine used to check the epoll IO even.
+2.All the place using thread means it need to be put in a queue for the re-schedule.
+3.SWITCH is not a specific way only for thread, some functions like sychroninizaion or SLEEP,ST_POLL,ST_COND_SIGNAL need to SWITCH as well.
+
+```
 
 
 * thread #1, queue = 'com.apple.main-thread', stop reason = breakpoint 1.1
