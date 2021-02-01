@@ -1,3 +1,5 @@
+1) ./configure --full --osx  && make
+2) lldb -- ./obj/srs -c conf/full.conf
 
 SRS:
 -https://segmentfault.com/a/1190000022872065
