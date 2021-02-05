@@ -1,7 +1,12 @@
 
 SRS:
 
-HIGHLIGHTS:
+## Reference:
+
+```
+https://www.cnblogs.com/jimodetiantang/tag/SRS/default.html?page=1
+```
+## HIGHLIGHTS:
 ```
 1. _st_idle_thread_start( call _ST_VP_IDLE ) is a coroutine used to check the epoll IO even.
 2.All the place using thread means it need to be put in a queue for the re-schedule.
